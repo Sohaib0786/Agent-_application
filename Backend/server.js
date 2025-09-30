@@ -1,15 +1,16 @@
 const express = require('express');
-//const connectDB = require('./config/db');
+const connectDB = require('./config/db');
 const dotenv = require('dotenv');
 const cors = require('cors');
 dotenv.config();
 
 const app = express();
-//connectDB();
+connectDB();
 
 // middleware
 app.use(cors());
 app.use(express.json());
+
 /*
 // routes
 app.use('/api/auth', require('./routes/auth'));
